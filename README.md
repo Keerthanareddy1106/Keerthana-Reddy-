@@ -104,5 +104,5 @@ Uncomment once you have a few months of regular commits; on a young account it w
 
 ## Contact
 
-- LinkedIn: [YOUR_LINKEDIN](https://www.linkedin.com/in/YOUR_LINKEDIN)
-- Email: YOUR_EMAIL
+- LinkedIn: [LINKEDIN]((https://www.linkedin.com/in/keerthanareddydoma/))
+- Email: keerthanareddydoma@gmail.com
