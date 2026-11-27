@@ -2,11 +2,11 @@
 HOW TO USE
 1. On GitHub, create a PUBLIC repository named exactly: Keerthanareddy1106
 2. Add a README.md to it and paste everything below this comment block.
-3. Replace every YOUR_... placeholder (LinkedIn, email, full name if different).
+3. Check that your name is spelled the way you want it.
 4. Delete anything you cannot comfortably discuss in an interview.
 -->
 
-<h1 align="center">Keerthana Reddy</h1>
+<h1 align="center">Keerthana Reddy Doma</h1>
 
 <p align="center">
   Final-year B.Tech Computer Science student · Full-stack and backend developer
@@ -18,8 +18,8 @@ HOW TO USE
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
-  <a href="mailto:YOUR_EMAIL"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square"></a>
+  <a href="https://www.linkedin.com/in/keerthanareddydoma/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square"></a>
+  <a href="mailto:keerthanareddydoma@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=flat-square"></a>
 </p>
 
 ## About
@@ -104,5 +104,5 @@ Uncomment once you have a few months of regular commits; on a young account it w
 
 ## Contact
 
-- LinkedIn: [LINKEDIN]((https://www.linkedin.com/in/keerthanareddydoma/))
+- LinkedIn: [linkedin.com/in/keerthanareddydoma](https://www.linkedin.com/in/keerthanareddydoma/)
 - Email: keerthanareddydoma@gmail.com
